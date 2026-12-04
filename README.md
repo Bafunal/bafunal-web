@@ -3,12 +3,8 @@
 A GitHub Pages-ready showcase site for the BAFUNAL ecosystem.
 
 ## Projects
-- GEM I — Active / In Development
-- GEMUltra CREATOR — Upcoming
-- GEMUltra ENGINE — Upcoming
+
 - KeepCutE — Upcoming
-- BGamingXControlE — Upcoming
-- GEMOS — Upcoming
 
 ## Run locally
 Open `index.html` in a browser.
